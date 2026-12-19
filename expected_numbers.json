@@ -85,24 +85,21 @@
 },
 "cas.cas_diffusion.T1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__cas_diffusion__c0__s0.json",
 "value": "0.22"
 },
 "cas.cas_diffusion.T4": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__cas_diffusion__c0__s0.json",
 "value": "0.08"
 },
 "cas.cas_gan.T1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__cas_gan__c0__s0.json",
 "value": "0.06"
@@ -130,32 +127,28 @@
 },
 "cas.cas_otcfm.T1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__cas_otcfm__c0__s0.json",
 "value": "0.50"
 },
 "cas.cas_otcfm.T4": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__cas_otcfm__c0__s0.json",
 "value": "0.13"
 },
 "cas.real50.T1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__real50__c0__s0.json",
 "value": "0.67"
 },
 "cas.real50.T4": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/F1__real50__c0__s0.json",
 "value": "0.48"
@@ -197,18 +190,10 @@
 },
 "dec.gen_width": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "configs/decisions.json",
 "value": "64"
-},
-"dec.scarcity_n_species": {
-"in": [
-"letter"
-],
-"source": "configs/decisions.json",
-"value": "36"
 },
 "disc.bala05_diffusion_s0_k0.tiers.all.auc": {
 "in": [
@@ -283,8 +268,7 @@
 "down.G2B_T4_validation.specaug.G2B:gen_soft_d0.25.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2B_T4_validation.json",
 "value": "+0.007"
@@ -292,8 +276,7 @@
 "down.G2B_T4_validation.specaug.G2B:gen_soft_d0.25.hi": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2B_T4_validation.json",
 "value": "+0.014"
@@ -301,8 +284,7 @@
 "down.G2B_T4_validation.specaug.G2B:gen_soft_d0.25.lo": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2B_T4_validation.json",
 "value": "-0.002"
@@ -403,8 +385,7 @@
 },
 "down.G2L_T4_validation.specaug.G2L:gen_hard_top1_d0.25.diff": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2L_T4_validation.json",
 "value": "-0.006"
@@ -432,8 +413,7 @@
 },
 "down.G2L_T4_validation.specaug.G2L:gen_random_d0.25.diff": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2L_T4_validation.json",
 "value": "-0.002"
@@ -462,8 +442,7 @@
 "down.G2L_T4_validation.specaug.G2L:gen_soft_d0.25.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2L_T4_validation.json",
 "value": "+0.003"
@@ -492,8 +471,7 @@
 "down.G2O_T4_validation.specaug.G2O:gen_soft_d0.25.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2O_T4_validation.json",
 "value": "+0.013"
@@ -501,8 +479,7 @@
 "down.G2O_T4_validation.specaug.G2O:gen_soft_d0.25.hi": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2O_T4_validation.json",
 "value": "+0.028"
@@ -510,8 +487,7 @@
 "down.G2O_T4_validation.specaug.G2O:gen_soft_d0.25.lo": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2O_T4_validation.json",
 "value": "-0.001"
@@ -523,29 +499,26 @@
 "source": "results/v2/analysis/downstream_G2O_T4_validation.json",
 "value": "0.53"
 },
-"down.G2_T4_test.raw.gen_soft_d0.25.diff": {
+"down.G2_T4_test.raw.nospec_gen_soft_d0.25.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
-"value": "+0.022"
+"value": "+0.004"
 },
-"down.G2_T4_test.raw.gen_soft_d0.25.hi": {
+"down.G2_T4_test.raw.nospec_gen_soft_d0.25.hi": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
-"value": "+0.030"
+"value": "+0.011"
 },
-"down.G2_T4_test.raw.gen_soft_d0.25.lo": {
+"down.G2_T4_test.raw.nospec_gen_soft_d0.25.lo": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
-"value": "+0.013"
+"value": "-0.003"
 },
 "down.G2_T4_test.specaug.balanced.diff": {
 "in": [
@@ -661,7 +634,8 @@
 },
 "down.G2_T4_test.specaug.gen_soft_d0.25.abs": {
 "in": [
-"paper"
+"paper",
+"letter"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
 "value": "0.023"
@@ -669,8 +643,7 @@
 "down.G2_T4_test.specaug.gen_soft_d0.25.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
 "value": "-0.023"
@@ -696,8 +669,7 @@
 "down.G2_T4_test.specaug.gen_soft_d0.25.p_holm": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
 "value": "0.037"
@@ -732,7 +704,8 @@
 },
 "down.G2_T4_test.specaug.mixup.abs": {
 "in": [
-"paper"
+"paper",
+"letter"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
 "value": "0.033"
@@ -740,8 +713,7 @@
 "down.G2_T4_test.specaug.mixup.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_test.json",
 "value": "+0.033"
@@ -918,24 +890,21 @@
 },
 "down.G2_T4_validation.specaug.gen_hard_top1_d0.25.diff": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "-0.005"
 },
 "down.G2_T4_validation.specaug.gen_hard_top1_d0.25.hi": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.005"
 },
 "down.G2_T4_validation.specaug.gen_hard_top1_d0.25.lo": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "-0.017"
@@ -949,24 +918,21 @@
 },
 "down.G2_T4_validation.specaug.gen_random_d0.25.diff": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "-0.012"
 },
 "down.G2_T4_validation.specaug.gen_random_d0.25.hi": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "-0.003"
 },
 "down.G2_T4_validation.specaug.gen_random_d0.25.lo": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "-0.022"
@@ -981,24 +947,21 @@
 "down.G2_T4_validation.specaug.gen_soft_d0.25.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.008"
 },
 "down.G2_T4_validation.specaug.gen_soft_d0.25.hi": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.016"
 },
 "down.G2_T4_validation.specaug.gen_soft_d0.25.lo": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "-0.001"
@@ -1041,24 +1004,21 @@
 "down.G2_T4_validation.specaug.mixup.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.052"
 },
 "down.G2_T4_validation.specaug.mixup.hi": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.072"
 },
 "down.G2_T4_validation.specaug.mixup.lo": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.029"
@@ -1073,8 +1033,7 @@
 "down.G2_T4_validation.specaug.noisemix.diff": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/downstream_G2_T4_validation.json",
 "value": "+0.036"
@@ -1512,8 +1471,7 @@
 "filt.bank_diffusion_s0__class_adaptive_d1.species_zero_used": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "data/v2/filters/bank_diffusion_s0__class_adaptive_d1.json",
 "value": "0"
@@ -1565,8 +1523,7 @@
 },
 "filt.bank_diffusion_s0__random_d1.species_zero_used": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "data/v2/filters/bank_diffusion_s0__random_d1.json",
 "value": "0"
@@ -1595,8 +1552,7 @@
 "filt.bank_diffusion_s0__soft_d1.species_zero_used": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "data/v2/filters/bank_diffusion_s0__soft_d1.json",
 "value": "0"
@@ -1617,8 +1573,7 @@
 },
 "filt.bank_diffusion_s0__top5_d1.species_zero_used": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "data/v2/filters/bank_diffusion_s0__top5_d1.json",
 "value": "2"
@@ -1630,27 +1585,6 @@
 "source": "data/v2/filters/bank_diffusion_s0__top5_d2.json",
 "value": "2"
 },
-"gate.cvae": {
-"in": [
-"letter"
-],
-"source": "configs/decisions.json",
-"value": "failed to train"
-},
-"gate.cvae.full_max": {
-"in": [
-"letter"
-],
-"source": "results/v2/runs/D2__cvae__s0.json",
-"value": "0.05"
-},
-"gate.cvae.full_min": {
-"in": [
-"letter"
-],
-"source": "results/v2/runs/D2__cvae__s0.json",
-"value": "0.02"
-},
 "gate.cvae.probe_T1": {
 "in": [
 "paper",
@@ -1659,13 +1593,6 @@
 "source": "configs/decisions.json",
 "value": "0.00"
 },
-"gate.diffusion": {
-"in": [
-"letter"
-],
-"source": "configs/decisions.json",
-"value": "passed"
-},
 "gate.diffusion.probe_T1": {
 "in": [
 "paper",
@@ -1673,13 +1600,6 @@
 ],
 "source": "configs/decisions.json",
 "value": "0.47"
-},
-"gate.gan": {
-"in": [
-"letter"
-],
-"source": "configs/decisions.json",
-"value": "failed to train"
 },
 "gate.gan.full_max": {
 "in": [
@@ -1704,13 +1624,6 @@
 ],
 "source": "configs/decisions.json",
 "value": "0.11"
-},
-"gate.otcfm": {
-"in": [
-"letter"
-],
-"source": "configs/decisions.json",
-"value": "passed"
 },
 "gate.otcfm.full_max": {
 "in": [
@@ -1943,8 +1856,7 @@
 "geemax.otcfm.knn_ssl_s0.recordist_disjoint": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_otcfm_s2_k0.json",
 "value": "0.52"
@@ -1958,32 +1870,28 @@
 },
 "geemin.bala05_diffusion.effv2s_s0.all": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_bala05_diffusion_s2_k0.json",
 "value": "0.13"
 },
 "geemin.diffusion.knn_ssl_s0.recordist_disjoint": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_diffusion_s2_k0.json",
 "value": "0.089"
 },
 "h.data.imbalance": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "data/h_eco/species.csv",
 "value": "174"
 },
 "h.data.n_classes": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "data/h_eco/species.csv",
 "value": "74"
@@ -2011,16 +1919,14 @@
 },
 "id.abl_genus_k0.effv2s_s0.all.T1.rsipr": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_abl_genus_k0.json",
 "value": "1.22"
 },
 "id.abl_genus_k0.effv2s_s0.all.T4.rsipr": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_abl_genus_k0.json",
 "value": "0.48"
@@ -2584,8 +2490,7 @@
 },
 "id.cfgw1_diffusion_s0.effv2s_s0.all.T1.rsipr": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_cfgw1_diffusion_s0.json",
 "value": "0.75"
@@ -2593,8 +2498,7 @@
 "id.cfgw1_diffusion_s0.effv2s_s0.all.T4.rsipr": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_cfgw1_diffusion_s0.json",
 "value": "0.09"
@@ -2629,8 +2533,7 @@
 },
 "id.cfgw4_diffusion_s0.effv2s_s0.all.T1.rsipr": {
 "in": [
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_cfgw4_diffusion_s0.json",
 "value": "1.28"
@@ -2638,16 +2541,14 @@
 "id.cfgw4_diffusion_s0.effv2s_s0.all.T4.rsipr": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_cfgw4_diffusion_s0.json",
 "value": "0.53"
 },
 "id.ctrl_blur.effv2s_s0.all.ALL.rsipr": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_ctrl_blur.json",
 "value": "0.29"
@@ -2661,8 +2562,7 @@
 },
 "id.ctrl_maskrows.effv2s_s0.all.ALL.rsipr": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_ctrl_maskrows.json",
 "value": "1.01"
@@ -2797,8 +2697,7 @@
 },
 "id.diffusion_s0_k0.effv2s_s0.all.ALL.rsipr": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_diffusion_s0_k0.json",
 "value": "0.87"
@@ -2844,8 +2743,7 @@
 },
 "id.diffusion_s0_k0.effv2s_s0.all.T1.sipr": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_diffusion_s0_k0.json",
 "value": "81.1"
@@ -2932,8 +2830,7 @@
 },
 "id.diffusion_s0_k0.effv2s_s0.all.T4.sipr": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_diffusion_s0_k0.json",
 "value": "18.1"
@@ -3164,13 +3061,6 @@
 "source": "results/v2/analysis/identity_diffusion_s2_k0.json",
 "value": "0.32"
 },
-"id.diffusion_s2_k0.effv2s_s0.all.gee_p": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/identity_diffusion_s2_k0.json",
-"value": "6.7e-20"
-},
 "id.gan_s0_k0.effv2s_s0.all.T1.rsipr": {
 "in": [
 "paper"
@@ -3210,8 +3100,7 @@
 "id.long_diffusion_s0_k0.effv2s_s0.all.T4.rsipr": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_long_diffusion_s0_k0.json",
 "value": "1.09"
@@ -3254,8 +3143,7 @@
 "id.long_diffusion_s1_k0.effv2s_s0.all.T4.rsipr": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_long_diffusion_s1_k0.json",
 "value": "1.00"
@@ -3298,8 +3186,7 @@
 "id.long_diffusion_s2_k0.effv2s_s0.all.T4.rsipr": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/identity_long_diffusion_s2_k0.json",
 "value": "1.04"
@@ -3574,13 +3461,6 @@
 "source": "results/v2/analysis/identity_otcfm_s1_k0.json",
 "value": "0.30"
 },
-"id.otcfm_s1_k0.effv2s_s0.all.gee_p": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/identity_otcfm_s1_k0.json",
-"value": "3.1e-21"
-},
 "id.otcfm_s2_k0.effv2s_s0.all.T1.rsipr": {
 "in": [
 "supplement"
@@ -3625,16 +3505,14 @@
 },
 "id3.bala05_diffusion.effv2s_s0.all.T1.max": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_bala05_diffusion_s0_k0.json",
 "value": "1.14"
 },
 "id3.bala05_diffusion.effv2s_s0.all.T1.min": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_bala05_diffusion_s0_k0.json",
 "value": "1.11"
@@ -3678,16 +3556,14 @@
 },
 "id3.bala0_diffusion.effv2s_s0.all.T1.mean": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_bala0_diffusion_s0_k0.json",
 "value": "0.98"
 },
 "id3.bala0_diffusion.effv2s_s0.all.T4.mean": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/identity_bala0_diffusion_s0_k0.json",
 "value": "1.65"
@@ -3736,43 +3612,40 @@
 "source": "results/v2/analysis/identity_diffusion_s0_k0.json",
 "value": "0.41"
 },
+"id3.long_diffusion.effv2s_s0.all.T4.max": {
+"in": [
+"letter"
+],
+"source": "results/v2/analysis/identity_long_diffusion_s0_k0.json",
+"value": "1.09"
+},
+"id3.long_diffusion.effv2s_s0.all.T4.min": {
+"in": [
+"letter"
+],
+"source": "results/v2/analysis/identity_long_diffusion_s0_k0.json",
+"value": "1.00"
+},
 "judge.convnext_t_s0.rec_f1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/B3__convnext_t__c0__s0.json",
 "value": "0.579"
 },
 "judge.effv2s_s0.rec_f1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/B2__effv2s__c0__s0.json",
 "value": "0.570"
 },
 "judge.effv2s_s2.rec_f1": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/runs/B2__effv2s__c0__s2.json",
 "value": "0.576"
-},
-"memo.diffusion_s0_k0.near_copy_rate": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/memo_diffusion_s0_k0.json",
-"value": "0.0000"
-},
-"memo.otcfm_s0_k0.near_copy_rate": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/memo_otcfm_s0_k0.json",
-"value": "0.0002"
 },
 "memotier.h.diffusion_s0_k0.T4.share_p1": {
 "in": [
@@ -3870,8 +3743,7 @@
 "memotier.main.bala0_diffusion_s0_k0.T4.share_p1": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/memo_tier.json",
 "value": "0.3"
@@ -3900,8 +3772,7 @@
 "memotier.main.diffusion_s0_k0.T4.diversity": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/memo_tier.json",
 "value": "0.299"
@@ -3946,8 +3817,7 @@
 "memotier.main.long_diffusion_s0_k0.T4.diversity": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/memo_tier.json",
 "value": "0.247"
@@ -3966,27 +3836,6 @@
 ],
 "source": "results/v2/analysis/memo_tier.json",
 "value": "0.1"
-},
-"memotier.main.long_diffusion_s1_k0.T4.median": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/memo_tier.json",
-"value": "0.142"
-},
-"memotier.main.long_diffusion_s2_k0.T4.median": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/memo_tier.json",
-"value": "0.133"
-},
-"memotier.main.long_diffusion_s2_k0.T4.share_p1": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/memo_tier.json",
-"value": "0.2"
 },
 "memotier.main.otcfm_s0_k0.T1.diversity": {
 "in": [
@@ -4042,8 +3891,7 @@
 "memotier.main.real_validation.T4.median": {
 "in": [
 "paper",
-"supplement",
-"letter"
+"supplement"
 ],
 "source": "results/v2/analysis/memo_tier.json",
 "value": "0.151"
@@ -4096,20 +3944,6 @@
 ],
 "source": "results/v2/analysis/roundtrip_rt_diffusion_s0_shuffled.json",
 "value": "0.06"
-},
-"rt.rt_diffusion_s0_shuffled.effv2s_s0.T4.t0.5.ok_cond": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/roundtrip_rt_diffusion_s0_shuffled.json",
-"value": "0.01"
-},
-"rt.rt_diffusion_s0_shuffled.effv2s_s0.T4.t0.5.ok_true": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/roundtrip_rt_diffusion_s0_shuffled.json",
-"value": "0.34"
 },
 "rt.rt_diffusion_s0_true.effv2s_s0.T1.t0.1.ok_true": {
 "in": [
@@ -4177,8 +4011,7 @@
 },
 "scar.exposure.convnext_t_s0.n10.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_exposure.json",
 "value": "+0.12"
@@ -4209,71 +4042,38 @@
 },
 "scar.exposure.knn_ssl_s0.n10.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_exposure.json",
 "value": "+0.29"
 },
-"scar.long.convnext_t_s0.n10.diff": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/scarcity_long.json",
-"value": "-0.32"
-},
 "scar.long.effv2s_s0.n10.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_long.json",
 "value": "-0.33"
 },
 "scar.long.effv2s_s0.n10.hi": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_long.json",
 "value": "-0.20"
 },
 "scar.long.effv2s_s0.n10.lo": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_long.json",
 "value": "-0.46"
 },
-"scar.long.knn_ssl_s0.n10.diff": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/scarcity_long.json",
-"value": "-0.43"
-},
 "scar.main.convnext_t_s0.n10.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_main.json",
 "value": "-0.56"
-},
-"scar.main.convnext_t_s0.n10.hi": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/scarcity_main.json",
-"value": "-0.42"
-},
-"scar.main.convnext_t_s0.n10.lo": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/scarcity_main.json",
-"value": "-0.70"
 },
 "scar.main.effv2s_s0.full.rsipr": {
 "in": [
@@ -4292,24 +4092,21 @@
 },
 "scar.main.effv2s_s0.n10.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_main.json",
 "value": "-0.56"
 },
 "scar.main.effv2s_s0.n10.hi": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_main.json",
 "value": "-0.43"
 },
 "scar.main.effv2s_s0.n10.lo": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_main.json",
 "value": "-0.69"
@@ -4338,32 +4135,23 @@
 "source": "results/v2/analysis/scarcity_main.json",
 "value": "0.87"
 },
+"scar.main.effv2s_s0.n_species": {
+"in": [
+"letter"
+],
+"source": "results/v2/analysis/scarcity_main.json",
+"value": "36"
+},
 "scar.main.knn_ssl_s0.n10.diff": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/scarcity_main.json",
 "value": "-0.74"
 },
-"scar.main.knn_ssl_s0.n10.hi": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/scarcity_main.json",
-"value": "-0.56"
-},
-"scar.main.knn_ssl_s0.n10.lo": {
-"in": [
-"letter"
-],
-"source": "results/v2/analysis/scarcity_main.json",
-"value": "-0.92"
-},
 "spg.n_species": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/species_identity_gain.json",
 "value": "115"
@@ -4377,40 +4165,23 @@
 },
 "spg.sipr_vs_gain.hi": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/species_identity_gain.json",
 "value": "+0.21"
 },
 "spg.sipr_vs_gain.lo": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/species_identity_gain.json",
 "value": "-0.17"
 },
 "spg.sipr_vs_gain.rho": {
 "in": [
-"paper",
-"letter"
+"paper"
 ],
 "source": "results/v2/analysis/species_identity_gain.json",
 "value": "+0.02"
-},
-"v1.rsipr.T1": {
-"in": [
-"letter"
-],
-"source": "results/per_sample/syn_v1__effv2_s0.logits.npy",
-"value": "0.94"
-},
-"v1.rsipr.T4": {
-"in": [
-"letter"
-],
-"source": "results/per_sample/syn_v1__effv2_s0.logits.npy",
-"value": "0.39"
 }
 }

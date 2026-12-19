@@ -191,3 +191,6 @@ Each entry: date, what changed, why, and which results it can affect.
   three GAN runs reach the threshold but collapse; OT-CFM well clear); that uniform sampling was the primary balancing variant and
   square-root the secondary one; that EfficientNet s1 (filter) and s2 (generator probe) are also identity judges; and the acoustic
   check for diffusion as well as OT-CFM. No result changed.
+- **2026-12-19. Interpretation corrected in the text.** An earlier draft credited synthetic data with the +0.022 test gain of
+  "synthetic + SpecAugment" over no augmentation. SpecAugment alone gives +0.044. The paper now reports the matched contrast, synthetic
+  data without SpecAugment against real data alone: +0.004 [−0.003, +0.011], equivalent within ±0.01.

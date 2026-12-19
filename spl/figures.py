@@ -26,7 +26,7 @@ TIERS = ["T1", "T2", "T3", "T4"]
 C = {"otcfm": "#257de0", "diffusion": "#f47230", "long_diffusion": "#00b894", "gan": "#f2a600", "cvae": "#ee7fac",
      "bala05_diffusion": "#ee7fac", "bala0_diffusion": "#f2a600"}
 LABEL = {"otcfm": "OT-CFM", "diffusion": "Diffusion", "long_diffusion": "Diffusion 4×", "gan": "GAN", "cvae": "CVAE",
-         "bala05_diffusion": "Diff., √-balanced", "bala0_diffusion": "Diff., balanced"}
+         "bala05_diffusion": "Diff., √-balanced", "bala0_diffusion": "Diff., uniform"}
 MARK = {"otcfm": "o", "diffusion": "s", "long_diffusion": "D", "gan": "^", "cvae": "v", "bala05_diffusion": "v", "bala0_diffusion": "^"}
 INK, INK2, GRID = "#1f1f1f", "#6b6b6b", "#e3e3e3"
 
@@ -109,7 +109,7 @@ def fig3():
     split = {"validation": (load("G2_T4_validation"), load("G2L_T4_validation")),
              "test": (load("G2_T4_test"), load("G2L_T4_test"))}
     extra = {"OT-CFM + soft": ("G2O_T4_validation", "G2O:gen_soft_d0.25"),
-             "balanced diffusion + soft": ("G2B_T4_validation", "G2B:gen_soft_d0.25")}
+             "uniform diffusion + soft": ("G2B_T4_validation", "G2B:gen_soft_d0.25")}
     base = [("mixup", "mixup"), ("noise mixing", "noisemix"), ("cRT", "crt"), ("logit adjustment", "logitadj"),
             ("no augmentation", "raw"), ("class-balanced sampling", "balanced")]
     gen = [("soft", "soft_d0.25"), ("random", "random_d0.25"), ("hard top-1", "hard_top1_d0.25")]
@@ -133,7 +133,7 @@ def fig3():
             v = get(sp, i)
             if not v:
                 continue
-            col = (C["long_diffusion"] if "4×" in n else C["otcfm"] if n.startswith("OT-CFM") else C["gan"] if n.startswith("balanced")
+            col = (C["long_diffusion"] if "4×" in n else C["otcfm"] if n.startswith("OT-CFM") else C["gan"] if n.startswith("uniform")
                    else C["diffusion"] if n.startswith("diffusion") else INK2)
             lo, hi = v["ci95"]
             ax.errorbar(v["mean_diff"], i + st["off"], xerr=[[v["mean_diff"] - lo], [hi - v["mean_diff"]]], fmt=st["fmt"],
