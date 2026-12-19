@@ -1,0 +1,2099 @@
+{
+ "strategy": "calibrated",
+ "dose": 0.25,
+ "tiers": [
+  "T4"
+ ],
+ "judge": "effv2s_s1",
+ "temperature": 2.843029737472534,
+ "tau": 0.5,
+ "syn": "syn_bank_bala0_diffusion_s0",
+ "n_species_targeted": 115,
+ "n_used": 2288,
+ "species_zero_used": 0,
+ "species_below_quota": 9,
+ "mean_used_per_species": 19.895652173913042,
+ "mean_retained_per_species": 296.04347826086956,
+ "per_species": [
+  {
+   "class_id": 0,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 351,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 2,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 6,
+   "quota": 31,
+   "used": 6
+  },
+  {
+   "class_id": 3,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 14,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 4,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 390,
+   "quota": 20,
+   "used": 20
+  },
+  {
+   "class_id": 5,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 150,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 7,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 384,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 8,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 158,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 9,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 497,
+   "quota": 19,
+   "used": 19
+  },
+  {
+   "class_id": 10,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 281,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 11,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 413,
+   "quota": 19,
+   "used": 19
+  },
+  {
+   "class_id": 13,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 381,
+   "quota": 14,
+   "used": 14
+  },
+  {
+   "class_id": 14,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 15,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 417,
+   "quota": 12,
+   "used": 12
+  },
+  {
+   "class_id": 16,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 348,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 17,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 8,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 18,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 495,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 20,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 182,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 21,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 174,
+   "quota": 25,
+   "used": 25
+  },
+  {
+   "class_id": 22,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 148,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 25,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 16,
+   "quota": 30,
+   "used": 16
+  },
+  {
+   "class_id": 26,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 21,
+   "used": 21
+  },
+  {
+   "class_id": 28,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 85,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 31,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 1,
+   "quota": 17,
+   "used": 1
+  },
+  {
+   "class_id": 32,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 415,
+   "quota": 21,
+   "used": 21
+  },
+  {
+   "class_id": 33,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 216,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 34,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 2,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 35,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 86,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 37,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 8,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 38,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 46,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 42,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 404,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 43,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 346,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 44,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 177,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 45,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 497,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 46,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 63,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 47,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 405,
+   "quota": 30,
+   "used": 30
+  },
+  {
+   "class_id": 48,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 450,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 49,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 229,
+   "quota": 28,
+   "used": 28
+  },
+  {
+   "class_id": 50,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 499,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 51,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 41,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 52,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 172,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 54,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 15,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 55,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 362,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 61,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 16,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 62,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 346,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 69,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 411,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 70,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 304,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 73,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 496,
+   "quota": 12,
+   "used": 12
+  },
+  {
+   "class_id": 74,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 497,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 76,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 283,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 77,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 320,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 78,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 319,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 79,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 478,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 80,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 225,
+   "quota": 14,
+   "used": 14
+  },
+  {
+   "class_id": 82,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 465,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 84,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 8,
+   "quota": 16,
+   "used": 8
+  },
+  {
+   "class_id": 88,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 269,
+   "quota": 15,
+   "used": 15
+  },
+  {
+   "class_id": 91,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 18,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 93,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 485,
+   "quota": 28,
+   "used": 28
+  },
+  {
+   "class_id": 95,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 394,
+   "quota": 27,
+   "used": 27
+  },
+  {
+   "class_id": 96,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 206,
+   "quota": 27,
+   "used": 27
+  },
+  {
+   "class_id": 100,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 482,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 101,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 364,
+   "quota": 20,
+   "used": 20
+  },
+  {
+   "class_id": 102,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 494,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 104,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 65,
+   "quota": 6,
+   "used": 6
+  },
+  {
+   "class_id": 105,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 106,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 107,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 130,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 108,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 497,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 109,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 318,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 110,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 142,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 111,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 499,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 115,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 73,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 116,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 31,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 119,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 368,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 123,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 491,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 132,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 435,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 134,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 327,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 135,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 491,
+   "quota": 21,
+   "used": 21
+  },
+  {
+   "class_id": 138,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 359,
+   "quota": 27,
+   "used": 27
+  },
+  {
+   "class_id": 142,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 498,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 143,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 471,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 146,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 451,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 151,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 335,
+   "quota": 6,
+   "used": 6
+  },
+  {
+   "class_id": 153,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 492,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 155,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 461,
+   "quota": 23,
+   "used": 23
+  },
+  {
+   "class_id": 156,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 435,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 157,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 178,
+   "quota": 23,
+   "used": 23
+  },
+  {
+   "class_id": 158,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 292,
+   "quota": 29,
+   "used": 29
+  },
+  {
+   "class_id": 161,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 31,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 163,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 451,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 166,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 82,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 169,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 42,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 170,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 19,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 171,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 7,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 173,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 2,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 174,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 77,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 176,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 59,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 178,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 63,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 179,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 20,
+   "quota": 30,
+   "used": 20
+  },
+  {
+   "class_id": 180,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 492,
+   "quota": 11,
+   "used": 11
+  },
+  {
+   "class_id": 181,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 117,
+   "quota": 9,
+   "used": 9
+  },
+  {
+   "class_id": 182,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 3,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 183,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 7,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 187,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 443,
+   "quota": 15,
+   "used": 15
+  },
+  {
+   "class_id": 190,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 306,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 191,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 489,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 193,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 194,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 27,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 196,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 292,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 201,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 153,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 203,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 486,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 204,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 432,
+   "quota": 23,
+   "used": 23
+  },
+  {
+   "class_id": 206,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 66,
+   "quota": 27,
+   "used": 27
+  },
+  {
+   "class_id": 207,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 210,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 387,
+   "quota": 30,
+   "used": 30
+  },
+  {
+   "class_id": 213,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 308,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 214,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 51,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 216,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 28,
+   "quota": 15,
+   "used": 15
+  },
+  {
+   "class_id": 218,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 211,
+   "quota": 17,
+   "used": 17
+  },
+  {
+   "class_id": 219,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 7,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 220,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 500,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 221,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 479,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 224,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 428,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 226,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 108,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 227,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 45,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 230,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 467,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 231,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 265,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 232,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 143,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 235,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 115,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 236,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 264,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 241,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 424,
+   "quota": 14,
+   "used": 14
+  },
+  {
+   "class_id": 244,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 4,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 245,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 93,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 247,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 43,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 248,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 9,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 249,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 348,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 250,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 6,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 251,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 45,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 252,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 475,
+   "quota": 23,
+   "used": 23
+  },
+  {
+   "class_id": 253,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 63,
+   "quota": 28,
+   "used": 28
+  },
+  {
+   "class_id": 256,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 449,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 257,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 432,
+   "quota": 10,
+   "used": 10
+  },
+  {
+   "class_id": 258,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 281,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 259,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 63,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 261,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 2,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 263,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 202,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 264,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 4,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 265,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 63,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 266,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 267,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 184,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 268,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 215,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 269,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 357,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 270,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 205,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 271,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 476,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 272,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 342,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 273,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 1,
+   "quota": 27,
+   "used": 1
+  },
+  {
+   "class_id": 274,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 9,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 275,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 56,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 276,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 29,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 279,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 16,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 281,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 16,
+   "quota": 6,
+   "used": 6
+  },
+  {
+   "class_id": 282,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 41,
+   "quota": 27,
+   "used": 27
+  },
+  {
+   "class_id": 283,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 465,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 284,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 474,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 286,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 8,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 287,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 225,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 288,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 34,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 289,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 283,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 292,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 271,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 294,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 473,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 295,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 474,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 296,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 7,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 300,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 185,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 302,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 61,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 305,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 34,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 306,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 42,
+   "quota": 29,
+   "used": 29
+  },
+  {
+   "class_id": 307,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 288,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 308,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 490,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 309,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 472,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 310,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 457,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 313,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 435,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 317,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 16,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 319,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 270,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 321,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 436,
+   "quota": 22,
+   "used": 22
+  },
+  {
+   "class_id": 322,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 34,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 325,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 137,
+   "quota": 16,
+   "used": 16
+  },
+  {
+   "class_id": 326,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 3,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 328,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 114,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 330,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 104,
+   "quota": 19,
+   "used": 19
+  },
+  {
+   "class_id": 332,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 0,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 337,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 381,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 338,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 496,
+   "quota": 11,
+   "used": 11
+  },
+  {
+   "class_id": 339,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 260,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 341,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 127,
+   "quota": 26,
+   "used": 26
+  },
+  {
+   "class_id": 343,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 106,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 344,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 339,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 346,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 15,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 347,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 188,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 348,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 33,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 349,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 68,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 350,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 1,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 351,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 386,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 353,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 17,
+   "quota": 25,
+   "used": 17
+  },
+  {
+   "class_id": 354,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 492,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 355,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 211,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 358,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 453,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 359,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 306,
+   "quota": 13,
+   "used": 13
+  },
+  {
+   "class_id": 361,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 35,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 365,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 314,
+   "quota": 12,
+   "used": 12
+  },
+  {
+   "class_id": 366,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 288,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 368,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 232,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 371,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 63,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 372,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 35,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 373,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 128,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 380,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 494,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 385,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 193,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 389,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 44,
+   "quota": 30,
+   "used": 30
+  },
+  {
+   "class_id": 391,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 15,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 393,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 18,
+   "quota": 19,
+   "used": 18
+  },
+  {
+   "class_id": 394,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 90,
+   "quota": 19,
+   "used": 19
+  },
+  {
+   "class_id": 398,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 6,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 400,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 24,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 401,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 25,
+   "quota": 25,
+   "used": 25
+  },
+  {
+   "class_id": 402,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 399,
+   "quota": 30,
+   "used": 30
+  },
+  {
+   "class_id": 404,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 27,
+   "used": 27
+  },
+  {
+   "class_id": 406,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 498,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 408,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 412,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 409,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 379,
+   "quota": 24,
+   "used": 24
+  },
+  {
+   "class_id": 410,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 498,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 411,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 393,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 412,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 497,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 413,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 454,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 416,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 314,
+   "quota": 30,
+   "used": 30
+  },
+  {
+   "class_id": 419,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 479,
+   "quota": 32,
+   "used": 32
+  },
+  {
+   "class_id": 421,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 450,
+   "quota": 21,
+   "used": 21
+  },
+  {
+   "class_id": 422,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 161,
+   "quota": 23,
+   "used": 23
+  },
+  {
+   "class_id": 425,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 421,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 426,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 493,
+   "quota": 20,
+   "used": 20
+  },
+  {
+   "class_id": 429,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 457,
+   "quota": 12,
+   "used": 12
+  },
+  {
+   "class_id": 431,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 366,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 432,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 173,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 433,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 500,
+   "quota": 19,
+   "used": 19
+  },
+  {
+   "class_id": 434,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 51,
+   "quota": 10,
+   "used": 10
+  },
+  {
+   "class_id": 435,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 129,
+   "quota": 23,
+   "used": 23
+  },
+  {
+   "class_id": 437,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 164,
+   "quota": 25,
+   "used": 25
+  },
+  {
+   "class_id": 439,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 492,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 442,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 178,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 443,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 483,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 444,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 90,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 445,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 476,
+   "quota": 31,
+   "used": 31
+  },
+  {
+   "class_id": 446,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 338,
+   "quota": 15,
+   "used": 15
+  },
+  {
+   "class_id": 448,
+   "tier": "T3",
+   "bank": 500,
+   "retained": 232,
+   "quota": 0,
+   "used": 0
+  },
+  {
+   "class_id": 449,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 52,
+   "quota": 12,
+   "used": 12
+  },
+  {
+   "class_id": 450,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 1,
+   "quota": 17,
+   "used": 1
+  },
+  {
+   "class_id": 451,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 207,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 452,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 429,
+   "quota": 30,
+   "used": 30
+  },
+  {
+   "class_id": 454,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 122,
+   "quota": 18,
+   "used": 18
+  },
+  {
+   "class_id": 455,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 169,
+   "quota": 9,
+   "used": 9
+  },
+  {
+   "class_id": 456,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 85,
+   "quota": 32,
+   "used": 32
+  },
+  {
+   "class_id": 458,
+   "tier": "T4",
+   "bank": 500,
+   "retained": 490,
+   "quota": 23,
+   "used": 23
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "syn": "syn_scar_n3_s0",
+ "embed": "ssl_s0",
+ "tier_col": "tier_v1",
+ "tiers": {
+  "all": {
+   "auc": 0.5968050942159204,
+   "auc_fold_sd": 0.19517672254946586,
+   "n_per_side": 600,
+   "folds": 5,
+   "floor_real_vs_real": 0.45654204808634163
+  },
+  "T1": {
+   "auc": 0.5733842401768162,
+   "auc_fold_sd": 0.13155864988924462,
+   "n_per_side": 600,
+   "folds": 5,
+   "floor_real_vs_real": 0.4474803333348011
+  },
+  "T2": {
+   "auc": null,
+   "n_per_side": 0,
+   "floor_real_vs_real": null
+  },
+  "T3": {
+   "auc": null,
+   "n_per_side": 0,
+   "floor_real_vs_real": null
+  },
+  "T4": {
+   "auc": null,
+   "n_per_side": 0,
+   "floor_real_vs_real": null
+  }
+ }
+}

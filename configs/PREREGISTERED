@@ -1,0 +1,5 @@
+prereg/PREREGISTRATION.md sha256 851c7ebd8c45ac686b316ef21e751850658f5c45daa00d65cb88aebe23bc325d
+OpenTimestamps proof prereg/PREREGISTRATION.md.ots, submitted 2026-11-13T11:03 IST (4 calendars), git b83546c
+Gate opened 2026-11-13T10:25 IST (D1 screen started; first runs aborted and restarted 10:5x, see DEVIATIONS/PREREG §6).
+At stamp time no generator run had finished; the only generator output seen was one step-1000 probe line (SIPR ≈ 0).
+OSF: not posted (optional, later; post this exact file unchanged).

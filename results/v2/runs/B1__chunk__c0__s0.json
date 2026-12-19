@@ -1,0 +1,232 @@
+{
+  "run_id": "B1__chunk__c0__s0",
+  "kind": "cls",
+  "status": "completed",
+  "started_utc": "20261112T030701Z",
+  "git_sha": "97c5ec7463ffe389c3c7abba783866bf14b46e52",
+  "config": {
+    "arch": "effv2s",
+    "no_pretrained": false,
+    "norm": "chunk",
+    "seed": 0,
+    "epochs": 12,
+    "batch": 128,
+    "lr": 0.001,
+    "wd": 0.01,
+    "label_smoothing": 0.0,
+    "chunks_per_rec": 0,
+    "eval_every": 2,
+    "weighting": "published",
+    "specaug": true,
+    "mixup": 0.0,
+    "noisemix": false,
+    "balanced": false,
+    "logit_adjust": 0.0,
+    "crt": 0,
+    "syn": [],
+    "syn_weights": [],
+    "syn_only": false,
+    "real_per_class": 0,
+    "debug_rows": 0,
+    "out": "checkpoints/v2/judges/B1_chunk.pt",
+    "run_name": "B1__chunk__c0__s0",
+    "n_train": 182912,
+    "n_synthetic": 0,
+    "git_sha": "97c5ec7463ffe389c3c7abba783866bf14b46e52"
+  },
+  "env": {
+    "python": "3.12.13",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA A40",
+    "host": "-"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.461500507956038,
+      "head_only": false,
+      "evaluated": false,
+      "rec_macro_f1": -1.0,
+      "wall_s": 390.3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6901321532719614,
+      "head_only": false,
+      "chunk_acc": 0.5496945241220607,
+      "chunk_macro_f1": 0.443522403041593,
+      "rec_acc": 0.6582230623818526,
+      "rec_macro_f1": 0.48652208809074704,
+      "chunk_tier_f1": {
+        "T1": 0.6006797056359964,
+        "T2": 0.4963483594929032,
+        "T3": 0.38820206272498414,
+        "T4": 0.35563453994291305
+      },
+      "rec_tier_f1": {
+        "T1": 0.6535823708552775,
+        "T2": 0.5407508723053189,
+        "T3": 0.43055297390589214,
+        "T4": 0.3916289933425483
+      },
+      "wall_s": 844.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.412246548927189,
+      "head_only": false,
+      "evaluated": false,
+      "rec_macro_f1": -1.0,
+      "wall_s": 1231.9
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.30249440970330743,
+      "head_only": false,
+      "chunk_acc": 0.5802421119159901,
+      "chunk_macro_f1": 0.4812316327711614,
+      "rec_acc": 0.6810964083175803,
+      "rec_macro_f1": 0.512708380991009,
+      "chunk_tier_f1": {
+        "T1": 0.6209023899477214,
+        "T2": 0.5279909878864416,
+        "T3": 0.44272390367255193,
+        "T4": 0.3898922997353717
+      },
+      "rec_tier_f1": {
+        "T1": 0.6729758382144155,
+        "T2": 0.5480304849863282,
+        "T3": 0.46633866552278547,
+        "T4": 0.4307388093577351
+      },
+      "wall_s": 1666.1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.222846738185976,
+      "head_only": false,
+      "evaluated": false,
+      "rec_macro_f1": -1.0,
+      "wall_s": 2055.7
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1600757091794296,
+      "head_only": false,
+      "chunk_acc": 0.5998347027079586,
+      "chunk_macro_f1": 0.5057362028125476,
+      "rec_acc": 0.7041587901701323,
+      "rec_macro_f1": 0.5445190393689562,
+      "chunk_tier_f1": {
+        "T1": 0.6492663663923597,
+        "T2": 0.538059543492618,
+        "T3": 0.4645537174173165,
+        "T4": 0.4311363551194462
+      },
+      "rec_tier_f1": {
+        "T1": 0.7021458049116112,
+        "T2": 0.5750331383598511,
+        "T3": 0.4922303973105429,
+        "T4": 0.47695662842115927
+      },
+      "wall_s": 2489.4
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.10770719943136665,
+      "head_only": false,
+      "evaluated": false,
+      "rec_macro_f1": -1.0,
+      "wall_s": 2890.8
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.07114802212783503,
+      "head_only": false,
+      "chunk_acc": 0.6139497949989466,
+      "chunk_macro_f1": 0.5255604001974721,
+      "rec_acc": 0.7162570888468809,
+      "rec_macro_f1": 0.5650962353826997,
+      "chunk_tier_f1": {
+        "T1": 0.6554343588670788,
+        "T2": 0.5588947120881598,
+        "T3": 0.4721553312565856,
+        "T4": 0.47393268467852095
+      },
+      "rec_tier_f1": {
+        "T1": 0.7053965466363833,
+        "T2": 0.5935866963734729,
+        "T3": 0.49303050837426843,
+        "T4": 0.535685884164145
+      },
+      "wall_s": 3479.5
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.04656327375930332,
+      "head_only": false,
+      "evaluated": false,
+      "rec_macro_f1": -1.0,
+      "wall_s": 3996.7
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.029135162729749253,
+      "head_only": false,
+      "chunk_acc": 0.6259581570972499,
+      "chunk_macro_f1": 0.5392765056803853,
+      "rec_acc": 0.7289224952741021,
+      "rec_macro_f1": 0.5813142766847803,
+      "chunk_tier_f1": {
+        "T1": 0.6655473501826952,
+        "T2": 0.5723807834985468,
+        "T3": 0.4863165189155752,
+        "T4": 0.48962683113378086
+      },
+      "rec_tier_f1": {
+        "T1": 0.7157594355300515,
+        "T2": 0.6020627978183856,
+        "T3": 0.5254386551197164,
+        "T4": 0.5436895364099563
+      },
+      "wall_s": 4583.1
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.02071383322713417,
+      "head_only": false,
+      "evaluated": false,
+      "rec_macro_f1": -1.0,
+      "wall_s": 5063.2
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.017237104656353353,
+      "head_only": false,
+      "chunk_acc": 0.627708363718865,
+      "chunk_macro_f1": 0.5422371106268297,
+      "rec_acc": 0.7315689981096408,
+      "rec_macro_f1": 0.5787148288816696,
+      "chunk_tier_f1": {
+        "T1": 0.6669829400298496,
+        "T2": 0.5715906273972508,
+        "T3": 0.49344958595977734,
+        "T4": 0.49240408816795156
+      },
+      "rec_tier_f1": {
+        "T1": 0.7179053944953688,
+        "T2": 0.6018103414463258,
+        "T3": 0.5200016046608338,
+        "T4": 0.5390841474823168
+      },
+      "wall_s": 5591.3
+    }
+  ],
+  "final": {
+    "best_val_rec_macro_f1": 0.5813142766847803,
+    "checkpoint": "checkpoints/v2/judges/B1_chunk.pt"
+  },
+  "wall_s": 5591.5,
+  "peak_vram_gb": 6.57
+}

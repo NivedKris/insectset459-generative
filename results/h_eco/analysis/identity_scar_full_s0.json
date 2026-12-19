@@ -1,0 +1,917 @@
+{
+ "syn": "syn_scar_full_s0",
+ "real": "real_validation",
+ "tier_scheme": "tier_v1",
+ "judges": {
+  "effv2s_s0": {
+   "all": {
+    "T1": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.7712682260370429,
+     "acc_real_ci": [
+      0.6514500368008568,
+      0.8717398912385552
+     ],
+     "acc_real_pooled": 0.7665469471523858,
+     "gap_pts": -22.87317739629571,
+     "gap_ci": [
+      -34.85499631991433,
+      -12.82601087614448
+     ],
+     "rsipr": 1.2965657941572863,
+     "rsipr_ci": [
+      1.1471311684663419,
+      1.535037138422834
+     ]
+    },
+    "ALL": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.7712682260370429,
+     "acc_real_ci": [
+      0.654865747877831,
+      0.8729448225526405
+     ],
+     "acc_real_pooled": 0.7665469471523858,
+     "gap_pts": -22.87317739629571,
+     "gap_ci": [
+      -34.513425212216895,
+      -12.705517744735952
+     ],
+     "rsipr": 1.2965657941572863,
+     "rsipr_ci": [
+      1.14554777595105,
+      1.5270305452049096
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "recordist_disjoint": {
+    "T1": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.5,
+     "acc_real_ci": [
+      0.0,
+      1.0
+     ],
+     "acc_real_pooled": 0.640625,
+     "gap_pts": -50.0,
+     "gap_ci": [
+      -100.0,
+      0.0
+     ],
+     "rsipr": 2.0,
+     "rsipr_ci": [
+      1.0,
+      NaN
+     ]
+    },
+    "ALL": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.5,
+     "acc_real_ci": [
+      0.0,
+      1.0
+     ],
+     "acc_real_pooled": 0.640625,
+     "gap_pts": -50.0,
+     "gap_ci": [
+      -100.0,
+      0.0
+     ],
+     "rsipr": 2.0,
+     "rsipr_ci": [
+      1.0,
+      NaN
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "fullband": {
+    "T1": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.8357809217549129,
+     "acc_real_ci": [
+      0.7632361647360154,
+      0.9063850831667453
+     ],
+     "acc_real_pooled": 0.8584070796460177,
+     "gap_pts": -16.421907824508708,
+     "gap_ci": [
+      -23.67638352639846,
+      -9.361491683325477
+     ],
+     "rsipr": 1.196485794268038,
+     "rsipr_ci": [
+      1.103283823831812,
+      1.3102104521775966
+     ]
+    },
+    "ALL": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.8357809217549129,
+     "acc_real_ci": [
+      0.7617161894002493,
+      0.9061729028384128
+     ],
+     "acc_real_pooled": 0.8584070796460177,
+     "gap_pts": -16.421907824508708,
+     "gap_ci": [
+      -23.828381059975065,
+      -9.382709716158725
+     ],
+     "rsipr": 1.196485794268038,
+     "rsipr_ci": [
+      1.1035421572071948,
+      1.3128249261206273
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   }
+  },
+  "effv2s_s1": {
+   "all": {
+    "T1": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.7774817726904544,
+     "acc_real_ci": [
+      0.6775754594724102,
+      0.8688698410225436
+     ],
+     "acc_real_pooled": 0.7768086198050282,
+     "gap_pts": -22.25182273095456,
+     "gap_ci": [
+      -32.24245405275899,
+      -13.113015897745642
+     ],
+     "rsipr": 1.2862037865396219,
+     "rsipr_ci": [
+      1.1509203712541582,
+      1.4758503809742332
+     ]
+    },
+    "ALL": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.7774817726904544,
+     "acc_real_ci": [
+      0.6779296005334854,
+      0.8670823731538088
+     ],
+     "acc_real_pooled": 0.7768086198050282,
+     "gap_pts": -22.25182273095456,
+     "gap_ci": [
+      -32.20703994665146,
+      -13.29176268461912
+     ],
+     "rsipr": 1.2862037865396219,
+     "rsipr_ci": [
+      1.1532929638956468,
+      1.4750794175145256
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "recordist_disjoint": {
+    "T1": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.4705882352941177,
+     "acc_real_ci": [
+      0.0,
+      0.9411764705882354
+     ],
+     "acc_real_pooled": 0.609375,
+     "gap_pts": -52.941176470588225,
+     "gap_ci": [
+      -100.0,
+      -5.88235294117646
+     ],
+     "rsipr": 2.125,
+     "rsipr_ci": [
+      1.0625,
+      NaN
+     ]
+    },
+    "ALL": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.4705882352941177,
+     "acc_real_ci": [
+      0.0,
+      0.9411764705882354
+     ],
+     "acc_real_pooled": 0.609375,
+     "gap_pts": -52.941176470588225,
+     "gap_ci": [
+      -100.0,
+      -5.88235294117646
+     ],
+     "rsipr": 2.125,
+     "rsipr_ci": [
+      1.0625,
+      NaN
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "fullband": {
+    "T1": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.8411895645945806,
+     "acc_real_ci": [
+      0.7557138382812223,
+      0.9189585409807259
+     ],
+     "acc_real_pooled": 0.8596713021491783,
+     "gap_pts": -15.881043540541938,
+     "gap_ci": [
+      -24.428616171877774,
+      -8.104145901927408
+     ],
+     "rsipr": 1.1887926837061509,
+     "rsipr_ci": [
+      1.0881883735246045,
+      1.3232522012678247
+     ]
+    },
+    "ALL": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.8411895645945806,
+     "acc_real_ci": [
+      0.7558281993303894,
+      0.9211241320752075
+     ],
+     "acc_real_pooled": 0.8596713021491783,
+     "gap_pts": -15.881043540541938,
+     "gap_ci": [
+      -24.41718006696106,
+      -7.887586792479251
+     ],
+     "rsipr": 1.1887926837061509,
+     "rsipr_ci": [
+      1.0856300092226359,
+      1.3230519865828472
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   }
+  },
+  "effv2s_s2": {
+   "all": {
+    "T1": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 0.9983333333333333,
+     "sipr_ci": [
+      0.995,
+      1.0
+     ],
+     "acc_real": 0.7903377579483343,
+     "acc_real_ci": [
+      0.6969909634298064,
+      0.8770379505947994
+     ],
+     "acc_real_pooled": 0.7839917906618779,
+     "gap_pts": -20.7995575384999,
+     "gap_ci": [
+      -30.134003151727068,
+      -12.172582702154168
+     ],
+     "rsipr": 1.2631730210194463,
+     "rsipr_ci": [
+      1.138851492951934,
+      1.4325159381043662
+     ]
+    },
+    "ALL": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 0.9983333333333333,
+     "sipr_ci": [
+      0.995,
+      1.0
+     ],
+     "acc_real": 0.7903377579483343,
+     "acc_real_ci": [
+      0.6976307658186759,
+      0.8779215963173818
+     ],
+     "acc_real_pooled": 0.7839917906618779,
+     "gap_pts": -20.7995575384999,
+     "gap_ci": [
+      -30.06410337126451,
+      -12.070179526213648
+     ],
+     "rsipr": 1.2631730210194463,
+     "rsipr_ci": [
+      1.1374776400680802,
+      1.431013642070491
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "recordist_disjoint": {
+    "T1": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.4852941176470588,
+     "acc_real_ci": [
+      0.0,
+      0.9705882352941176
+     ],
+     "acc_real_pooled": 0.625,
+     "gap_pts": -51.470588235294116,
+     "gap_ci": [
+      -100.0,
+      -2.941176470588236
+     ],
+     "rsipr": 2.0606060606060606,
+     "rsipr_ci": [
+      1.0303030303030303,
+      NaN
+     ]
+    },
+    "ALL": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 1.0,
+     "sipr_ci": [
+      1.0,
+      1.0
+     ],
+     "acc_real": 0.4852941176470588,
+     "acc_real_ci": [
+      0.0,
+      0.9705882352941176
+     ],
+     "acc_real_pooled": 0.625,
+     "gap_pts": -51.470588235294116,
+     "gap_ci": [
+      -100.0,
+      -2.941176470588236
+     ],
+     "rsipr": 2.0606060606060606,
+     "rsipr_ci": [
+      1.0303030303030303,
+      NaN
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "fullband": {
+    "T1": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 0.9981818181818182,
+     "sipr_ci": [
+      0.9945454545454545,
+      1.0
+     ],
+     "acc_real": 0.8223412022008298,
+     "acc_real_ci": [
+      0.7385489584886189,
+      0.90536018161465
+     ],
+     "acc_real_pooled": 0.8356510745891277,
+     "gap_pts": -17.58406159809883,
+     "gap_ci": [
+      -26.04561138185992,
+      -9.285735033341773
+     ],
+     "rsipr": 1.2138292663804107,
+     "rsipr_ci": [
+      1.1024549127468888,
+      1.3528419025776377
+     ]
+    },
+    "ALL": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 0.9981818181818182,
+     "sipr_ci": [
+      0.9945454545454545,
+      1.0
+     ],
+     "acc_real": 0.8223412022008298,
+     "acc_real_ci": [
+      0.7373680095162084,
+      0.9022426113906523
+     ],
+     "acc_real_pooled": 0.8356510745891277,
+     "gap_pts": -17.58406159809883,
+     "gap_ci": [
+      -26.173813894077615,
+      -9.553254774962964
+     ],
+     "rsipr": 1.2138292663804107,
+     "rsipr_ci": [
+      1.1058553684522547,
+      1.3545726635612538
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   }
+  },
+  "convnext_t_s0": {
+   "all": {
+    "T1": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 0.9916666666666667,
+     "sipr_ci": [
+      0.98,
+      1.0
+     ],
+     "acc_real": 0.7956391946627234,
+     "acc_real_ci": [
+      0.6972497720123927,
+      0.8849290490712265
+     ],
+     "acc_real_pooled": 0.8040020523345305,
+     "gap_pts": -19.602747200394333,
+     "gap_ci": [
+      -29.4559404088652,
+      -10.428701469354612
+     ],
+     "rsipr": 1.246377344553822,
+     "rsipr_ci": [
+      1.1177668315769587,
+      1.4215187160628542
+     ]
+    },
+    "ALL": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 0.9916666666666667,
+     "sipr_ci": [
+      0.98,
+      1.0
+     ],
+     "acc_real": 0.7956391946627234,
+     "acc_real_ci": [
+      0.6991023173266304,
+      0.8867596714631515
+     ],
+     "acc_real_pooled": 0.8040020523345305,
+     "gap_pts": -19.602747200394333,
+     "gap_ci": [
+      -29.25828457571492,
+      -10.309013551002032
+     ],
+     "rsipr": 1.246377344553822,
+     "rsipr_ci": [
+      1.1167849862893844,
+      1.4180439500472042
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "recordist_disjoint": {
+    "T1": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 0.985,
+     "sipr_ci": [
+      0.955,
+      1.0
+     ],
+     "acc_real": 0.4705882352941177,
+     "acc_real_ci": [
+      0.0,
+      0.9411764705882354
+     ],
+     "acc_real_pooled": 0.609375,
+     "gap_pts": -51.44117647058823,
+     "gap_ci": [
+      -100.0,
+      -2.882352941176458
+     ],
+     "rsipr": 2.0931249999999997,
+     "rsipr_ci": [
+      1.030625,
+      NaN
+     ]
+    },
+    "ALL": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 0.985,
+     "sipr_ci": [
+      0.955,
+      1.0
+     ],
+     "acc_real": 0.4705882352941177,
+     "acc_real_ci": [
+      0.0,
+      0.9411764705882354
+     ],
+     "acc_real_pooled": 0.609375,
+     "gap_pts": -51.44117647058823,
+     "gap_ci": [
+      -100.0,
+      -2.882352941176458
+     ],
+     "rsipr": 2.0931249999999997,
+     "rsipr_ci": [
+      1.030625,
+      NaN
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "fullband": {
+    "T1": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 0.990909090909091,
+     "sipr_ci": [
+      0.9781818181818182,
+      1.0
+     ],
+     "acc_real": 0.8782319767422757,
+     "acc_real_ci": [
+      0.8098345825622136,
+      0.9392014851481464
+     ],
+     "acc_real_pooled": 0.8912768647281921,
+     "gap_pts": -11.267711416681525,
+     "gap_ci": [
+      -18.383640981197917,
+      -4.961579683223454
+     ],
+     "rsipr": 1.1282999448332331,
+     "rsipr_ci": [
+      1.0530435593005336,
+      1.2264113434617234
+     ]
+    },
+    "ALL": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 0.990909090909091,
+     "sipr_ci": [
+      0.9781818181818182,
+      1.0
+     ],
+     "acc_real": 0.8782319767422757,
+     "acc_real_ci": [
+      0.8128996344033024,
+      0.9404045795132907
+     ],
+     "acc_real_pooled": 0.8912768647281921,
+     "gap_pts": -11.267711416681525,
+     "gap_ci": [
+      -18.12372016077942,
+      -4.859695938912908
+     ],
+     "rsipr": 1.1282999448332331,
+     "rsipr_ci": [
+      1.0514889545125095,
+      1.2226551146752234
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   }
+  },
+  "knn_ssl_s0": {
+   "all": {
+    "T1": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 0.95,
+     "sipr_ci": [
+      0.9183333333333333,
+      0.98
+     ],
+     "acc_real": 0.5659035061889024,
+     "acc_real_ci": [
+      0.45745127210785314,
+      0.6670197206162986
+     ],
+     "acc_real_pooled": 0.5479733196511031,
+     "gap_pts": -38.40964938110976,
+     "gap_ci": [
+      -50.17369517164733,
+      -27.415922405485826
+     ],
+     "rsipr": 1.6787314261362494,
+     "rsipr_ci": [
+      1.4125710751038385,
+      2.0947009561910077
+     ]
+    },
+    "ALL": {
+     "n_species": 12,
+     "n_syn": 600,
+     "n_real": 1949,
+     "sipr": 0.95,
+     "sipr_ci": [
+      0.9166666666666666,
+      0.9783333333333334
+     ],
+     "acc_real": 0.5659035061889024,
+     "acc_real_ci": [
+      0.46041046510306183,
+      0.6681153695270144
+     ],
+     "acc_real_pooled": 0.5479733196511031,
+     "gap_pts": -38.40964938110976,
+     "gap_ci": [
+      -49.8227845849279,
+      -27.166844024798273
+     ],
+     "rsipr": 1.6787314261362494,
+     "rsipr_ci": [
+      1.4092396477146627,
+      2.0748055296497747
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "recordist_disjoint": {
+    "T1": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 0.935,
+     "sipr_ci": [
+      0.895,
+      0.98
+     ],
+     "acc_real": 0.2542892156862745,
+     "acc_real_ci": [
+      0.0,
+      0.71875
+     ],
+     "acc_real_pooled": 0.375,
+     "gap_pts": -68.07107843137256,
+     "gap_ci": [
+      -97.0,
+      -20.625000000000004
+     ],
+     "rsipr": 3.676915662650603,
+     "rsipr_ci": [
+      1.2869565217391306,
+      NaN
+     ]
+    },
+    "ALL": {
+     "n_species": 4,
+     "n_syn": 200,
+     "n_real": 64,
+     "sipr": 0.935,
+     "sipr_ci": [
+      0.895,
+      0.98
+     ],
+     "acc_real": 0.2542892156862745,
+     "acc_real_ci": [
+      0.0,
+      0.71875
+     ],
+     "acc_real_pooled": 0.375,
+     "gap_pts": -68.07107843137256,
+     "gap_ci": [
+      -97.0,
+      -20.625000000000004
+     ],
+     "rsipr": 3.676915662650603,
+     "rsipr_ci": [
+      1.2869565217391306,
+      NaN
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   },
+   "fullband": {
+    "T1": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 0.9454545454545454,
+     "sipr_ci": [
+      0.9127272727272727,
+      0.9781818181818182
+     ],
+     "acc_real": 0.6260002557289511,
+     "acc_real_ci": [
+      0.48223454288967604,
+      0.7552875096853343
+     ],
+     "acc_real_pooled": 0.6472819216182049,
+     "gap_pts": -31.94542897255943,
+     "gap_ci": [
+      -47.00755222037494,
+      -18.851779845261607
+     ],
+     "rsipr": 1.5103101585056113,
+     "rsipr_ci": [
+      1.2505747933174456,
+      1.9682875293814066
+     ]
+    },
+    "ALL": {
+     "n_species": 11,
+     "n_syn": 550,
+     "n_real": 791,
+     "sipr": 0.9454545454545454,
+     "sipr_ci": [
+      0.9109090909090909,
+      0.9781818181818182
+     ],
+     "acc_real": 0.6260002557289511,
+     "acc_real_ci": [
+      0.4780442972380818,
+      0.7549759806858047
+     ],
+     "acc_real_pooled": 0.6472819216182049,
+     "gap_pts": -31.94542897255943,
+     "gap_ci": [
+      -47.4105521037734,
+      -18.86848911916455
+     ],
+     "rsipr": 1.5103101585056113,
+     "rsipr_ci": [
+      1.2517206367589073,
+      1.9866686890505973
+     ]
+    },
+    "gee_source_x_tier": {
+     "error": "ValueError: must have at least one row in constraint matrix",
+     "wald_chi2": NaN,
+     "wald_p": NaN,
+     "df": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "gpu": "NVIDIA A40",
+ "gen": [
+  {
+   "family": "otcfm",
+   "width": 64,
+   "params_unet_M": 26.4601,
+   "s_per_step": 0.2951038837432861,
+   "epoch_min_full": 13.407322568160792,
+   "peak_vram_gb": 11.610556928
+  },
+  {
+   "family": "diffusion",
+   "width": 64,
+   "params_unet_M": 26.4601,
+   "s_per_step": 0.29467053413391114,
+   "epoch_min_full": 13.387634389462571,
+   "peak_vram_gb": 11.610557952
+  },
+  {
+   "family": "gan",
+   "width": 64,
+   "params_unet_M": 26.4601,
+   "s_per_step": 0.8943049430847168,
+   "epoch_min_full": 40.63055590507884,
+   "peak_vram_gb": 15.486506496
+  },
+  {
+   "family": "cvae",
+   "width": 64,
+   "params_unet_M": 26.476228,
+   "s_per_step": 0.36732168197631837,
+   "epoch_min_full": 16.688361447726688,
+   "peak_vram_gb": 14.051162624
+  },
+  {
+   "family": "otcfm",
+   "width": 96,
+   "params_unet_M": 59.406244,
+   "s_per_step": 0.4822195053100586,
+   "epoch_min_full": 21.908462790598474,
+   "peak_vram_gb": 17.892109312
+  },
+  {
+   "family": "diffusion",
+   "width": 96,
+   "params_unet_M": 59.406244,
+   "s_per_step": 0.4820694923400879,
+   "epoch_min_full": 21.901647318527104,
+   "peak_vram_gb": 17.892110336
+  },
+  {
+   "family": "gan",
+   "width": 96,
+   "params_unet_M": 59.406244,
+   "s_per_step": 1.1512276172637939,
+   "epoch_min_full": 52.30320868110905,
+   "peak_vram_gb": 21.642225152
+  },
+  {
+   "family": "cvae",
+   "width": 96,
+   "params_unet_M": 59.430436,
+   "s_per_step": 0.555687141418457,
+   "epoch_min_full": 25.246284994532665,
+   "peak_vram_gb": 20.165778944
+  },
+  {
+   "family": "otcfm",
+   "width": 128,
+   "params_unet_M": 105.496452,
+   "s_per_step": 0.6678662061691284,
+   "epoch_min_full": 30.342866196477164,
+   "peak_vram_gb": 24.295569408
+  },
+  {
+   "family": "diffusion",
+   "width": 128,
+   "params_unet_M": 105.496452,
+   "s_per_step": 0.6683161497116089,
+   "epoch_min_full": 30.36330827990547,
+   "peak_vram_gb": 24.128457216
+  },
+  {
+   "family": "gan",
+   "width": 128,
+   "params_unet_M": 105.496452,
+   "s_per_step": 1.403291654586792,
+   "epoch_min_full": 63.75512118512143,
+   "peak_vram_gb": 27.752738304
+  },
+  {
+   "family": "cvae",
+   "width": 128,
+   "params_unet_M": 105.528708,
+   "s_per_step": 0.7426386833190918,
+   "epoch_min_full": 33.739970658992725,
+   "peak_vram_gb": 26.402303488
+  }
+ ],
+ "cls": [
+  {
+   "arch": "effv2s",
+   "s_per_step_b128": 0.12167088985443116,
+   "epoch_min_full": 2.763909520168478,
+   "epoch_min_cap8": 1.3747701574085902,
+   "val_eval_min": 0.49243113360057283,
+   "peak_vram_gb": 6.525895168
+  },
+  {
+   "arch": "convnext_t",
+   "s_per_step_b128": 0.10356844663619995,
+   "epoch_min_full": 2.352689422994542,
+   "epoch_min_cap8": 1.1702290486653024,
+   "val_eval_min": 0.5674468127451837,
+   "peak_vram_gb": 5.191840768
+  }
+ ],
+ "cap8_chunks": 86777
+}

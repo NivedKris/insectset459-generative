@@ -1,0 +1,42 @@
+{
+ "syn": "syn_bala05_diffusion_s2_k0",
+ "embed": "ssl_s0",
+ "tier_col": "tier_v1",
+ "tiers": {
+  "all": {
+   "auc": 0.9064837981674658,
+   "auc_fold_sd": 0.012078514125922363,
+   "n_per_side": 22950,
+   "folds": 5,
+   "floor_real_vs_real": 0.5099818560383165
+  },
+  "T1": {
+   "auc": 0.8414908580267223,
+   "auc_fold_sd": 0.032511759506943606,
+   "n_per_side": 3650,
+   "folds": 5,
+   "floor_real_vs_real": 0.4831595159035418
+  },
+  "T2": {
+   "auc": 0.87252097812851,
+   "auc_fold_sd": 0.014317418451199427,
+   "n_per_side": 6300,
+   "folds": 5,
+   "floor_real_vs_real": 0.5257998202876648
+  },
+  "T3": {
+   "auc": 0.8730688544503838,
+   "auc_fold_sd": 0.02377661627878131,
+   "n_per_side": 7250,
+   "folds": 5,
+   "floor_real_vs_real": 0.4806957808777943
+  },
+  "T4": {
+   "auc": 0.7977881153156922,
+   "auc_fold_sd": 0.04402359946561041,
+   "n_per_side": 2768,
+   "folds": 5,
+   "floor_real_vs_real": 0.510687368441945
+  }
+ }
+}
