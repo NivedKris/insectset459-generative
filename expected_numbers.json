@@ -1582,7 +1582,6 @@
 },
 "filt.bank_diffusion_s0__class_adaptive_d1.species_zero_used": {
 "in": [
-"paper",
 "supplement"
 ],
 "source": "data/v2/filters/bank_diffusion_s0__class_adaptive_d1.json",
@@ -1747,7 +1746,6 @@
 },
 "filt.bank_diffusion_s0__soft_d1.species_zero_used": {
 "in": [
-"paper",
 "supplement"
 ],
 "source": "data/v2/filters/bank_diffusion_s0__soft_d1.json",
