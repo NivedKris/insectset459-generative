@@ -161,6 +161,8 @@ def downstream(root, pre):
                 k = f"{pre}down.{name}.{ref}.{cond}"
                 put(f"{k}.diff", v["mean_diff"], f, "{:+.3f}")
                 put(f"{k}.abs", abs(v["mean_diff"]), f, "{:.3f}")
+                if "tost" in v:
+                    put(f"{k}.lo90", v["tost"]["ci90"][0], f, "{:+.4f}"); put(f"{k}.hi90", v["tost"]["ci90"][1], f, "{:+.4f}")
                 put(f"{k}.lo", v["ci95"][0], f, "{:+.3f}")
                 put(f"{k}.hi", v["ci95"][1], f, "{:+.3f}")
                 put(f"{k}.p_holm", v["p_holm"], f, "{:.2g}")
@@ -258,6 +260,15 @@ def decisions():
             x = [json.load(open(f))["history"][-1]["probe_sipr_T1"] for f in fs]
             if x:
                 put(f"gate.{fam}.full_min", min(x), fs[0], "{:.2f}"); put(f"gate.{fam}.full_max", max(x), fs[0], "{:.2f}")
+        th = next(iter(d["d1"]["families"].values()))["competence"]["probe_species"]["threshold"]
+        put("gate.threshold", th, "configs/decisions.json", "{:.2f}"); put("gate.real_acc", 2 * th, "configs/decisions.json", "{:.2f}")
+    if "g1" in d:                                              # downstream screen that picks the configuration
+        for c, v in d["g1"]["evidence"].items():
+            fs = sorted(glob.glob(f"results/v2/runs/G1__{c}__c?__s?.json"))      # unrounded; the evidence has 4 decimals
+            x = [max((e for e in json.load(open(f))["history"] if e.get("rec_macro_f1", -1) >= 0 and (e.get("head_only") or c != "crt")),
+                     key=lambda e: e["rec_macro_f1"])["rec_tier_f1"]["T4"] for f in fs]
+            assert abs(sum(x) / len(x) - v) < 1e-4, c
+            put(f"screen.{c}", sum(x) / len(x), fs[0])
     if "e" in d:
         put("dec.scarcity_n_species", len(d["e"]["species"]), "configs/decisions.json", "{}")
 

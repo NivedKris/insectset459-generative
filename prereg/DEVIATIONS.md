@@ -194,3 +194,8 @@ Each entry: date, what changed, why, and which results it can affect.
 - **2026-12-19. Interpretation corrected in the text.** An earlier draft credited synthetic data with the +0.022 test gain of
   "synthetic + SpecAugment" over no augmentation. SpecAugment alone gives +0.044. The paper now reports the matched contrast, synthetic
   data without SpecAugment against real data alone: +0.004 [−0.003, +0.011], equivalent within ±0.01.
+- **2026-12-21. Reporting corrected after a check of the letter against the supplement (no result changed).** (1) The bound on the tier
+  interaction over all judges is p ≤ 6.0e-12 (kNN, diffusion), not 2.8e-12, which was the OT-CFM maximum. (2) Rule G1 picks one
+  configuration, the best of six strategies × three doses in the G1 screen; the unfiltered and hard top-1 rows are its fixed controls.
+  The text had said that all three were chosen; the screen is now in the supplement. (3) Diversity of real validation chunks added
+  (`scripts/memo_tier.py`). (4) The equivalence of synthetic and real-only training now shows its 90% CI, [−0.0018, +0.0096].

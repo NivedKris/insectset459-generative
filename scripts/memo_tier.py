@@ -19,7 +19,7 @@ def run(P,sp,names,key='main'):
     for t in ['T1','T2','T3','T4']:
         r=rd[rt==t]; q1,q5=np.nanpercentile(r,[1,5])
         print(f'{t}: real val own-class NN median {np.nanmedian(r):.4f} p5 {q5:.4f}')
-        res.setdefault('real_validation',{})[t]={'median':float(np.nanmedian(r))}
+        res.setdefault('real_validation',{})[t]={'median':float(np.nanmedian(r)),'diversity':float(np.mean([v for c,v in D[names[0]][2].items() if tier[c]==t]))}
         for n in names[1:]:
             tt,d,div,y,nn=D[n]; x=d[tt==t]
             dv=np.mean([v for c,v in div.items() if tier[c]==t])

@@ -112,7 +112,7 @@ def fig3():
              "uniform diffusion + soft": ("G2B_T4_validation", "G2B:gen_soft_d0.25")}
     base = [("mixup", "mixup"), ("noise mixing", "noisemix"), ("cRT", "crt"), ("logit adjustment", "logitadj"),
             ("no augmentation", "raw"), ("class-balanced sampling", "balanced")]
-    gen = [("soft", "soft_d0.25"), ("random", "random_d0.25"), ("hard top-1", "hard_top1_d0.25")]
+    gen = [("soft", "soft_d0.25"), ("unfiltered", "random_d0.25"), ("hard top-1", "hard_top1_d0.25")]
     names = [n for n, _ in base] + [f"diffusion + {n}" for n, _ in gen] + [f"diffusion 4× + {n}" for n, _ in gen]
     names += [n for n, (f, _) in extra.items() if load(f)]
 

@@ -185,7 +185,7 @@ def downstream(split, name, ref, cond):
         p = (np.sum(np.abs(boot - d.mean()) >= abs(d.mean())) + 1) / (B + 1)
         lo, hi = np.percentile(boot, [2.5, 97.5])
         l90, h90 = np.percentile(boot, [5, 95])
-        _hb[key] = {"diff": d.mean(), "lo": lo, "hi": hi, "p": p,
+        _hb[key] = {"diff": d.mean(), "lo": lo, "hi": hi, "p": p, "lo90": l90, "hi90": h90,
                     "equiv": "equivalent" if l90 > -0.01 and h90 < 0.01 else "not equivalent"}
     return _hb[key]
 
@@ -222,10 +222,13 @@ def recompute(key, with_gee):
     if m := re.fullmatch(r"down\.(\w+?)_T4_(validation|test)\.mean\.(.+)", k):
         st, c = m[3].split(":") if ":" in m[3] else ("G2", m[3])
         return runs(m[2], st, c).mean(), None
-    if m := re.fullmatch(r"down\.((\w+?)_T4_(validation|test))\.(specaug|raw)\.(.+)\.(diff|lo|hi|p_holm|equiv)", k):
+    if m := re.fullmatch(r"down\.((\w+?)_T4_(validation|test))\.(specaug|raw)\.(.+)\.(diff|lo|hi|lo90|hi90|p_holm|equiv)", k):
         if m[6] == "p_holm":
             return holm(m[3], m[1], m[4], m[5]), "p"
-        return downstream(m[3], m[1], m[4], m[5])[m[6]], 0.0015 if m[6] in ("lo", "hi") else None
+        return downstream(m[3], m[1], m[4], m[5])[m[6]], 0.0015 if m[6] in ("lo", "hi", "lo90", "hi90") else None
+    if m := re.fullmatch(r"screen\.(.+)", k):
+        x = runs("validation", "G1", m[1])
+        return None if x is None else (x.mean(), None)
     if m := re.fullmatch(r"cas\.(.+)\.(T\d|all)", k):
         f = [v for r, v in rec_f1("validation").items() if re.fullmatch(r"F\d__" + re.escape(m[1]) + r"__c\d+__s\d+", r)]
         if f:
