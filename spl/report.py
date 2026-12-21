@@ -262,6 +262,8 @@ def decisions():
                 put(f"gate.{fam}.full_min", min(x), fs[0], "{:.2f}"); put(f"gate.{fam}.full_max", max(x), fs[0], "{:.2f}")
         th = next(iter(d["d1"]["families"].values()))["competence"]["probe_species"]["threshold"]
         put("gate.threshold", th, "configs/decisions.json", "{:.2f}"); put("gate.real_acc", 2 * th, "configs/decisions.json", "{:.2f}")
+        alt = next(iter(d["d1"]["families"].values()))["competence"]["all_T1_chunks"]["threshold"]
+        put("gate.threshold_alt", alt, "configs/decisions.json", "{:.2f}")
     if "g1" in d:                                              # downstream screen that picks the configuration
         for c, v in d["g1"]["evidence"].items():
             fs = sorted(glob.glob(f"results/v2/runs/G1__{c}__c?__s?.json"))      # unrounded; the evidence has 4 decimals

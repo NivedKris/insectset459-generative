@@ -1896,6 +1896,14 @@
 "source": "configs/decisions.json",
 "value": "0.33"
 },
+"gate.threshold_alt": {
+"in": [
+"paper",
+"letter"
+],
+"source": "configs/decisions.json",
+"value": "0.35"
+},
 "geemax.diffusion.convnext_t_s0.all": {
 "in": [
 "supplement"
